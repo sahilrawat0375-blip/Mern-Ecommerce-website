@@ -23,6 +23,7 @@ import Edituser from './pages/Useredit/Edituser'
 import Products from './pages/products/products'
 import Editproduct from './pages/Editproduct/Editproduct'
 import Orders from './pages/Orders/Orders'
+import SkinAnalysis from './pages/SkinAnalysis/SkinAnalysis'
 
 
  const App = () => { 
@@ -67,8 +68,9 @@ import Orders from './pages/Orders/Orders'
 
                  <Route path="/admin/user/:id/edit" component={Edituser}/>
                  <Route path="/admin/product/:id/edit" component={Editproduct}/>
+                 <Route path="/skin-analysis" component={SkinAnalysis}/>
 
-                 
+
                  <Route component={NotFoundPage} />
 
 
