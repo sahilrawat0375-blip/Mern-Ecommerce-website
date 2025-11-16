@@ -1,0 +1,191 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dermi AI - Skin Diseases Library</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- Navigation Header -->
+    <header class="navbar">
+        <div class="container">
+            <div class="nav-content">
+                <div class="logo">DERMI AI</div>
+                <nav class="nav-links">
+                    <a href="#" class="nav-link">Home</a>
+                    <a href="#" class="nav-link">About</a>
+                    <a href="#" class="nav-link">Skin Checker</a>
+                    <a href="#" class="nav-link">Disease Library</a>
+                    <a href="#" class="nav-link">Recommendations</a>
+                    <a href="#" class="nav-link">Contact</a>
+                </nav>
+                <button class="btn-primary">Start Analysis</button>
+            </div>
+        </div>
+    </header>
+
+    <!-- Main Content -->
+    <main>
+        <div class="container">
+            <!-- Hero Section -->
+            <section class="hero">
+                <div class="hero-content">
+                    <h1>Skin Diseases Library</h1>
+                    <p class="subtitle">Browse common skin conditions detected by Dermi AI. Learn symptoms, causes, and treatment basics to better understand your skin health.</p>
+
+                    <!-- Search Bar -->
+                    <div class="search-container">
+                        <input type="text" class="search-input" placeholder="Search skin diseases (e.g. Acne, Psoriasis, Eczema)">
+                        <button class="search-btn">
+                            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <circle cx="11" cy="11" r="8"></circle>
+                                <path d="m21 21-4.35-4.35"></path>
+                            </svg>
+                        </button>
+                    </div>
+
+                    <!-- Filter Buttons -->
+                    <div class="filter-buttons">
+                        <button class="filter-btn active" data-filter="all">All</button>
+                        <button class="filter-btn" data-filter="fungal">Fungal</button>
+                        <button class="filter-btn" data-filter="bacterial">Bacterial</button>
+                        <button class="filter-btn" data-filter="allergic">Allergic / Immune</button>
+                        <button class="filter-btn" data-filter="viral">Viral</button>
+                        <button class="filter-btn" data-filter="pigmentation">Pigmentation</button>
+                        <button class="filter-btn" data-filter="tumors">Tumors / Cancer</button>
+                    </div>
+                </div>
+
+                <!-- Hero Illustration -->
+                <div class="hero-illustration">
+                    <div class="illustration-circle">
+                        <div class="icon-badge icon-ai">AI</div>
+                        <div class="icon-badge icon-plus">+</div>
+                        <div class="icon-badge icon-dna">DNA</div>
+                        <div class="icon-badge icon-test">TEST</div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Disease Cards Grid -->
+            <section class="diseases-grid">
+                <!-- Row 1 -->
+                <div class="disease-card" data-category="bacterial">
+                    <div class="card-header">
+                        <div class="avatar avatar-male-1"></div>
+                        <div class="card-info">
+                            <h3>Acne Vulgaris</h3>
+                            <p>Inflammation of thef folliclen reacted to bacteria, pimples, blackheads.</p>
+                        </div>
+                    </div>
+                    <button class="btn-learn">Learn More</button>
+                </div>
+
+                <div class="disease-card" data-category="allergic">
+                    <div class="card-header">
+                        <div class="avatar avatar-female-1"></div>
+                        <div class="card-info">
+                            <h3>Eczema</h3>
+                            <p>(Atopic Dermatitis) red, drifs, itme, patchands.</p>
+                        </div>
+                    </div>
+                    <button class="btn-learn">Learn More</button>
+                </div>
+
+                <div class="disease-card" data-category="allergic">
+                    <div class="card-header">
+                        <div class="avatar avatar-male-2"></div>
+                        <div class="card-info">
+                            <h3>Psoriasis</h3>
+                            <p>Autoimmune nfin allergti, waeteria-caused.</p>
+                        </div>
+                    </div>
+                    <button class="btn-learn">Learn More</button>
+                </div>
+
+                <div class="disease-card" data-category="tumors">
+                    <div class="card-header">
+                        <div class="avatar avatar-female-2"></div>
+                        <div class="card-info">
+                            <h3>Melanoma</h3>
+                            <p>(Skin Cancel) Inkjet by, pimarorthmarkls.</p>
+                        </div>
+                    </div>
+                    <button class="btn-learn">Learn More</button>
+                </div>
+
+                <!-- Row 2 -->
+                <div class="disease-card" data-category="allergic">
+                    <div class="card-header">
+                        <div class="avatar avatar-male-3"></div>
+                        <div class="card-info">
+                            <h3>Seborrheic Dermatitis</h3>
+                            <p>Coubles die, derement redustes mrfolk.</p>
+                        </div>
+                    </div>
+                    <button class="btn-learn">Learn More</button>
+                </div>
+
+                <div class="disease-card" data-category="bacterial">
+                    <div class="card-header">
+                        <div class="avatar avatar-female-3"></div>
+                        <div class="card-info">
+                            <h3>Rosacea</h3>
+                            <p>Los utlliny repllaqd rackes.</p>
+                        </div>
+                    </div>
+                    <button class="btn-learn">Learn More</button>
+                </div>
+
+                <div class="disease-card" data-category="viral">
+                    <div class="card-header">
+                        <div class="avatar avatar-male-4"></div>
+                        <div class="card-info">
+                            <h3>Vitiligo</h3>
+                            <p>Loss of liyxiods. unchecl.</p>
+                        </div>
+                    </div>
+                    <button class="btn-learn">Learn More</button>
+                </div>
+
+                <div class="disease-card" data-category="allergic">
+                    <div class="card-header">
+                        <div class="avatar avatar-male-5"></div>
+                        <div class="card-info">
+                            <h3>Urticaria</h3>
+                            <p>(Hives) thikgeyned weloied.</p>
+                        </div>
+                    </div>
+                    <button class="btn-learn">Learn More</button>
+                </div>
+
+                <!-- Row 3 -->
+                <div class="disease-card" data-category="bacterial">
+                    <div class="card-header">
+                        <div class="avatar avatar-icon"></div>
+                        <div class="card-info">
+                            <h3>Cellulitis</h3>
+                            <p>Warm, fuhPV viral.</p>
+                        </div>
+                    </div>
+                    <button class="btn-learn">Learn More</button>
+                </div>
+            </section>
+
+            <!-- Load More Button -->
+            <div class="load-more-section">
+                <button class="btn-secondary">Load More Diseases</button>
+            </div>
+
+            <!-- CTA Section -->
+            <section class="cta-section">
+                <h2>Wondering what your skin condition might be?</h2>
+                <button class="btn-primary btn-large">Start AI Skin Scan</button>
+            </section>
+        </div>
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>
